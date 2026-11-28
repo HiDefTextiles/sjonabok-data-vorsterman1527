@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-vorsterman1527",
+  "source_url": "https://archive.org/details/VostermanAf1527CeEstUngMET",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Ce est ung tractat de la noble art de leguille ascavoir ouvraiges de spaigne...",
+    "accessionNumber": "53.566.3(1-46)",
+    "objectDate": "after 1527",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 6 7/8 x 5 11/16 in. (17.5 x 14.5 cm)",
+    "creditLine": "Gift of Mary M. Greenwood, in memory of Eliza Rudd Greenwood, 1953",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 88545,
+        "role": "Printer",
+        "name": "Willem Vosterman",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "white-line counted plates n7 to n42 read; worn print, 42 bands marked redo; n25 is a counted blackletter alphabet"
+  },
+  "provenance": [
+    {
+      "entry_as_listed": "Mary M. Greenwood",
+      "source_url": "https://www.metmuseum.org/art/collection/search/358594"
+    }
+  ],
+  "exhibition_history": [
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/358594"
+    }
+  ],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 4 b",
+      "source_url": "https://www.metmuseum.org/art/collection/search/358594"
+    }
+  ],
+  "references": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/metadata/VostermanAf1527CeEstUngMET",
+      "role": "Internet Archive item metadata",
+      "item_id": "VostermanAf1527CeEstUngMET"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/358594",
+      "role": "Museum object record",
+      "object_id": 358594
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/358594",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "vorsterman1527",
+    "title": "Ce est ung tractat de la noble art de leguille",
+    "author": "",
+    "publisher": "Willem Vorsterman",
+    "place": "Antwerp",
+    "country": "Low Countries",
+    "year": "1527",
+    "year_note": "English edition 'A neawe treatys' (BnF)",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "",
+    "record_url": "https://archive.org/details/VostermanAf1527CeEstUngMET",
+    "rights": "Public Domain",
+    "rights_source": "Met Open Access scans on archive.org (CC0)",
+    "images": "49",
+    "chart_plates": "",
+    "notes": "white-line counted plates n7 to n42 read; worn print, 42 bands marked redo; n25 is a counted blackletter alphabet",
+    "lat": "51.2194",
+    "lon": "4.4025",
+    "status": "partly digitised (40 charts)",
+    "first_edition": "1527",
+    "copied_from": "quentel1529",
+    "copied_note": "Dutch-French copy of Quentel"
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "not_available_in_consulted_records"
+  }
+}
