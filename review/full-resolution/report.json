@@ -1,0 +1,3233 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "source_scale": 1,
+  "pages": [
+    {
+      "book": "vorsterman1527",
+      "image": "n9",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n9/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_10_p7",
+          "book": "vorsterman1527",
+          "plate": "10",
+          "band": "7",
+          "image": "n9",
+          "region": "b7",
+          "box": "432 437 1334 1972",
+          "angle": "-0.250000000000008",
+          "pitch": "11.55/11.55",
+          "rows": "11",
+          "cols": "78",
+          "uncertain": "0.124",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n9_b1",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": -0.250000000000008,
+            "rows": 39,
+            "cols": 77,
+            "pitch_x": 15.4,
+            "pitch_y": 15.4,
+            "threshold": 0.455,
+            "uncertain": 220,
+            "fill": 0.784,
+            "uncertain_fraction": 0.0733,
+            "grid": "candidates/woodcut/n9_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b2",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": -0.250000000000008,
+            "rows": 11,
+            "cols": 76,
+            "pitch_x": 15.4,
+            "pitch_y": 15.4,
+            "threshold": 0.455,
+            "uncertain": 87,
+            "fill": 0.346,
+            "uncertain_fraction": 0.1041,
+            "grid": "candidates/woodcut/n9_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b3",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": -0.250000000000008,
+            "rows": 23,
+            "cols": 76,
+            "pitch_x": 15.4,
+            "pitch_y": 15.4,
+            "threshold": 0.455,
+            "uncertain": 86,
+            "fill": 0.751,
+            "uncertain_fraction": 0.0492,
+            "grid": "candidates/woodcut/n9_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b4",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": -0.250000000000008,
+            "rows": 15,
+            "cols": 76,
+            "pitch_x": 15.4,
+            "pitch_y": 15.4,
+            "threshold": 0.455,
+            "uncertain": 80,
+            "fill": 0.266,
+            "uncertain_fraction": 0.0702,
+            "grid": "candidates/woodcut/n9_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b5",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": -0.250000000000008,
+            "rows": 19,
+            "cols": 76,
+            "pitch_x": 15.4,
+            "pitch_y": 15.4,
+            "threshold": 0.455,
+            "uncertain": 53,
+            "fill": 0.672,
+            "uncertain_fraction": 0.0367,
+            "grid": "candidates/woodcut/n9_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b6",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": -0.250000000000008,
+            "rows": 11,
+            "cols": 76,
+            "pitch_x": 15.4,
+            "pitch_y": 15.4,
+            "threshold": 0.455,
+            "uncertain": 100,
+            "fill": 0.478,
+            "uncertain_fraction": 0.1196,
+            "grid": "candidates/woodcut/n9_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n9_b1",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": 0.0,
+            "rows": 44,
+            "cols": 78,
+            "pitch_x": 15.52,
+            "pitch_y": 15.35,
+            "threshold": 0.467,
+            "uncertain": 76,
+            "fill": 0.671,
+            "uncertain_fraction": 0.0221,
+            "grid": "candidates/warped/n9_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b2",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": 0.0,
+            "rows": 11,
+            "cols": 77,
+            "pitch_x": 15.52,
+            "pitch_y": 15.35,
+            "threshold": 0.467,
+            "uncertain": 33,
+            "fill": 0.275,
+            "uncertain_fraction": 0.039,
+            "grid": "candidates/warped/n9_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b3",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": 0.0,
+            "rows": 24,
+            "cols": 77,
+            "pitch_x": 15.52,
+            "pitch_y": 15.35,
+            "threshold": 0.467,
+            "uncertain": 39,
+            "fill": 0.7,
+            "uncertain_fraction": 0.0211,
+            "grid": "candidates/warped/n9_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b4",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": 0.0,
+            "rows": 15,
+            "cols": 77,
+            "pitch_x": 15.52,
+            "pitch_y": 15.35,
+            "threshold": 0.467,
+            "uncertain": 45,
+            "fill": 0.203,
+            "uncertain_fraction": 0.039,
+            "grid": "candidates/warped/n9_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b5",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": 0.0,
+            "rows": 19,
+            "cols": 77,
+            "pitch_x": 15.52,
+            "pitch_y": 15.35,
+            "threshold": 0.467,
+            "uncertain": 18,
+            "fill": 0.653,
+            "uncertain_fraction": 0.0123,
+            "grid": "candidates/warped/n9_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n9_b6",
+            "box": [
+              586,
+              632,
+              1780,
+              2628
+            ],
+            "angle": 0.0,
+            "rows": 11,
+            "cols": 76,
+            "pitch_x": 15.52,
+            "pitch_y": 15.35,
+            "threshold": 0.467,
+            "uncertain": 49,
+            "fill": 0.388,
+            "uncertain_fraction": 0.0586,
+            "grid": "candidates/warped/n9_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n13",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n13/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_14_p1",
+          "book": "vorsterman1527",
+          "plate": "14",
+          "band": "1",
+          "image": "n13",
+          "region": "b1",
+          "box": "428 522 1331 2005",
+          "angle": "-1.2500000000000044",
+          "pitch": "10.48/10.48",
+          "rows": "49",
+          "cols": "86",
+          "uncertain": "0.205",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_14_p2",
+          "book": "vorsterman1527",
+          "plate": "14",
+          "band": "2",
+          "image": "n13",
+          "region": "b2",
+          "box": "428 522 1331 2005",
+          "angle": "-1.2500000000000044",
+          "pitch": "10.48/10.48",
+          "rows": "43",
+          "cols": "87",
+          "uncertain": "0.125",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_14_p3",
+          "book": "vorsterman1527",
+          "plate": "14",
+          "band": "3",
+          "image": "n13",
+          "region": "b3",
+          "box": "428 522 1331 2005",
+          "angle": "-1.2500000000000044",
+          "pitch": "10.48/10.48",
+          "rows": "46",
+          "cols": "87",
+          "uncertain": "0.25",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n13_b1",
+            "box": [
+              572,
+              696,
+              1775,
+              2670
+            ],
+            "angle": -1.2500000000000044,
+            "rows": 49,
+            "cols": 86,
+            "pitch_x": 13.97,
+            "pitch_y": 13.97,
+            "threshold": 0.467,
+            "uncertain": 655,
+            "fill": 0.46,
+            "uncertain_fraction": 0.1554,
+            "grid": "candidates/woodcut/n13_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n13_b2",
+            "box": [
+              572,
+              696,
+              1775,
+              2670
+            ],
+            "angle": -1.2500000000000044,
+            "rows": 43,
+            "cols": 87,
+            "pitch_x": 13.97,
+            "pitch_y": 13.97,
+            "threshold": 0.467,
+            "uncertain": 376,
+            "fill": 0.703,
+            "uncertain_fraction": 0.1005,
+            "grid": "candidates/woodcut/n13_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n13_b3",
+            "box": [
+              572,
+              696,
+              1775,
+              2670
+            ],
+            "angle": -1.2500000000000044,
+            "rows": 46,
+            "cols": 87,
+            "pitch_x": 13.97,
+            "pitch_y": 13.97,
+            "threshold": 0.467,
+            "uncertain": 731,
+            "fill": 0.561,
+            "uncertain_fraction": 0.1827,
+            "grid": "candidates/woodcut/n13_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n13_b1",
+            "box": [
+              572,
+              696,
+              1775,
+              2670
+            ],
+            "angle": 0.0,
+            "rows": 138,
+            "cols": 91,
+            "pitch_x": 12.93,
+            "pitch_y": 14.45,
+            "threshold": 0.471,
+            "uncertain": 1003,
+            "fill": 0.47,
+            "uncertain_fraction": 0.0799,
+            "grid": "candidates/warped/n13_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n14",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n14/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_15_p1",
+          "book": "vorsterman1527",
+          "plate": "15",
+          "band": "1",
+          "image": "n14",
+          "region": "b1",
+          "box": "585 522 1506 2024",
+          "angle": "-0.9500000000000055",
+          "pitch": "11.13/11.13",
+          "rows": "45",
+          "cols": "83",
+          "uncertain": "0.127",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_15_p3",
+          "book": "vorsterman1527",
+          "plate": "15",
+          "band": "3",
+          "image": "n14",
+          "region": "b3",
+          "box": "585 522 1506 2024",
+          "angle": "-0.9500000000000055",
+          "pitch": "11.13/11.13",
+          "rows": "41",
+          "cols": "83",
+          "uncertain": "0.178",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n14_b1",
+            "box": [
+              781,
+              699,
+              2010,
+              2698
+            ],
+            "angle": -0.9500000000000055,
+            "rows": 45,
+            "cols": 83,
+            "pitch_x": 14.84,
+            "pitch_y": 14.84,
+            "threshold": 0.478,
+            "uncertain": 437,
+            "fill": 0.34,
+            "uncertain_fraction": 0.117,
+            "grid": "candidates/woodcut/n14_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n14_b2",
+            "box": [
+              781,
+              699,
+              2010,
+              2698
+            ],
+            "angle": -0.9500000000000055,
+            "rows": 37,
+            "cols": 83,
+            "pitch_x": 14.84,
+            "pitch_y": 14.84,
+            "threshold": 0.478,
+            "uncertain": 115,
+            "fill": 0.75,
+            "uncertain_fraction": 0.0374,
+            "grid": "candidates/woodcut/n14_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n14_b3",
+            "box": [
+              781,
+              699,
+              2010,
+              2698
+            ],
+            "angle": -0.9500000000000055,
+            "rows": 41,
+            "cols": 83,
+            "pitch_x": 14.84,
+            "pitch_y": 14.84,
+            "threshold": 0.478,
+            "uncertain": 570,
+            "fill": 0.447,
+            "uncertain_fraction": 0.1675,
+            "grid": "candidates/woodcut/n14_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n14_b1",
+            "box": [
+              781,
+              699,
+              2010,
+              2698
+            ],
+            "angle": 0.0,
+            "rows": 126,
+            "cols": 82,
+            "pitch_x": 14.84,
+            "pitch_y": 15.99,
+            "threshold": 0.482,
+            "uncertain": 442,
+            "fill": 0.443,
+            "uncertain_fraction": 0.0428,
+            "grid": "candidates/warped/n14_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n16",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n16/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_17_p1",
+          "book": "vorsterman1527",
+          "plate": "17",
+          "band": "1",
+          "image": "n16",
+          "region": "b1",
+          "box": "615 577 1508 2059",
+          "angle": "-8.881784197001252e-15",
+          "pitch": "10.31/10.31",
+          "rows": "71",
+          "cols": "86",
+          "uncertain": "0.135",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_17_p2",
+          "book": "vorsterman1527",
+          "plate": "17",
+          "band": "2",
+          "image": "n16",
+          "region": "b2",
+          "box": "615 577 1508 2059",
+          "angle": "-8.881784197001252e-15",
+          "pitch": "10.31/10.31",
+          "rows": "69",
+          "cols": "86",
+          "uncertain": "0.219",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n16_b1",
+            "box": [
+              819,
+              769,
+              2010,
+              2745
+            ],
+            "angle": 0.09999999999999076,
+            "rows": 71,
+            "cols": 87,
+            "pitch_x": 13.75,
+            "pitch_y": 13.75,
+            "threshold": 0.443,
+            "uncertain": 778,
+            "fill": 0.711,
+            "uncertain_fraction": 0.126,
+            "grid": "candidates/woodcut/n16_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n16_b2",
+            "box": [
+              819,
+              769,
+              2010,
+              2745
+            ],
+            "angle": 0.09999999999999076,
+            "rows": 69,
+            "cols": 87,
+            "pitch_x": 13.75,
+            "pitch_y": 13.75,
+            "threshold": 0.443,
+            "uncertain": 953,
+            "fill": 0.514,
+            "uncertain_fraction": 0.1588,
+            "grid": "candidates/woodcut/n16_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n16_b1",
+            "box": [
+              819,
+              769,
+              2010,
+              2745
+            ],
+            "angle": 0.0,
+            "rows": 71,
+            "cols": 85,
+            "pitch_x": 13.75,
+            "pitch_y": 13.74,
+            "threshold": 0.447,
+            "uncertain": 352,
+            "fill": 0.604,
+            "uncertain_fraction": 0.0583,
+            "grid": "candidates/warped/n16_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n16_b2",
+            "box": [
+              819,
+              769,
+              2010,
+              2745
+            ],
+            "angle": 0.0,
+            "rows": 68,
+            "cols": 86,
+            "pitch_x": 13.75,
+            "pitch_y": 13.74,
+            "threshold": 0.447,
+            "uncertain": 541,
+            "fill": 0.387,
+            "uncertain_fraction": 0.0925,
+            "grid": "candidates/warped/n16_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n17",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n17/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_18_p1",
+          "book": "vorsterman1527",
+          "plate": "18",
+          "band": "1",
+          "image": "n17",
+          "region": "b1",
+          "box": "387 529 1308 1275",
+          "angle": "-1.350000000000004",
+          "pitch": "8.87/8.87",
+          "rows": "75",
+          "cols": "100",
+          "uncertain": "0.146",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n17_b1",
+            "box": [
+              544,
+              1716,
+              1733,
+              2680
+            ],
+            "angle": -1.2500000000000044,
+            "rows": 74,
+            "cols": 91,
+            "pitch_x": 13.34,
+            "pitch_y": 13.34,
+            "threshold": 0.427,
+            "uncertain": 646,
+            "fill": 0.688,
+            "uncertain_fraction": 0.0959,
+            "grid": "candidates/woodcut/n17_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n17_b1",
+            "box": [
+              544,
+              1716,
+              1733,
+              2680
+            ],
+            "angle": 0.0,
+            "rows": 80,
+            "cols": 89,
+            "pitch_x": 13.35,
+            "pitch_y": 12.08,
+            "threshold": 0.439,
+            "uncertain": 453,
+            "fill": 0.647,
+            "uncertain_fraction": 0.0636,
+            "grid": "candidates/warped/n17_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n20",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n20/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_21_p1",
+          "book": "vorsterman1527",
+          "plate": "21",
+          "band": "1",
+          "image": "n20",
+          "region": "b1",
+          "box": "600 517 1514 1994",
+          "angle": "0.7999999999999883",
+          "pitch": "10.86/10.86",
+          "rows": "112",
+          "cols": "85",
+          "uncertain": "0.134",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_21_p2",
+          "book": "vorsterman1527",
+          "plate": "21",
+          "band": "2",
+          "image": "n20",
+          "region": "b2",
+          "box": "600 517 1514 1994",
+          "angle": "0.7999999999999883",
+          "pitch": "10.86/10.86",
+          "rows": "19",
+          "cols": "85",
+          "uncertain": "0.162",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n20_b1",
+            "box": [
+              800,
+              682,
+              1995,
+              2658
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 112,
+            "cols": 83,
+            "pitch_x": 14.49,
+            "pitch_y": 14.49,
+            "threshold": 0.443,
+            "uncertain": 1036,
+            "fill": 0.652,
+            "uncertain_fraction": 0.1114,
+            "grid": "candidates/woodcut/n20_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b2",
+            "box": [
+              800,
+              682,
+              1995,
+              2658
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 19,
+            "cols": 83,
+            "pitch_x": 14.49,
+            "pitch_y": 14.49,
+            "threshold": 0.443,
+            "uncertain": 218,
+            "fill": 0.576,
+            "uncertain_fraction": 0.1382,
+            "grid": "candidates/woodcut/n20_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n20_b1",
+            "box": [
+              800,
+              682,
+              1995,
+              2658
+            ],
+            "angle": 0.0,
+            "rows": 51,
+            "cols": 82,
+            "pitch_x": 14.49,
+            "pitch_y": 15.93,
+            "threshold": 0.447,
+            "uncertain": 253,
+            "fill": 0.513,
+            "uncertain_fraction": 0.0605,
+            "grid": "candidates/warped/n20_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b2",
+            "box": [
+              800,
+              682,
+              1995,
+              2658
+            ],
+            "angle": 0.0,
+            "rows": 8,
+            "cols": 82,
+            "pitch_x": 14.49,
+            "pitch_y": 15.93,
+            "threshold": 0.447,
+            "uncertain": 40,
+            "fill": 0.627,
+            "uncertain_fraction": 0.061,
+            "grid": "candidates/warped/n20_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b3",
+            "box": [
+              800,
+              682,
+              1995,
+              2658
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 81,
+            "pitch_x": 14.49,
+            "pitch_y": 15.93,
+            "threshold": 0.447,
+            "uncertain": 154,
+            "fill": 0.276,
+            "uncertain_fraction": 0.1056,
+            "grid": "candidates/warped/n20_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b4",
+            "box": [
+              800,
+              682,
+              1995,
+              2658
+            ],
+            "angle": 0.0,
+            "rows": 25,
+            "cols": 81,
+            "pitch_x": 14.49,
+            "pitch_y": 15.93,
+            "threshold": 0.447,
+            "uncertain": 144,
+            "fill": 0.414,
+            "uncertain_fraction": 0.0711,
+            "grid": "candidates/warped/n20_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n20_b5",
+            "box": [
+              800,
+              682,
+              1995,
+              2658
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 82,
+            "pitch_x": 14.49,
+            "pitch_y": 15.93,
+            "threshold": 0.447,
+            "uncertain": 146,
+            "fill": 0.369,
+            "uncertain_fraction": 0.0989,
+            "grid": "candidates/warped/n20_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n22",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n22/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_23_p1",
+          "book": "vorsterman1527",
+          "plate": "23",
+          "band": "1",
+          "image": "n22",
+          "region": "b1",
+          "box": "589 491 1512 2013",
+          "angle": "-0.8500000000000059",
+          "pitch": "10.68/10.68",
+          "rows": "73",
+          "cols": "85",
+          "uncertain": "0.122",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n22_b1",
+            "box": [
+              784,
+              645,
+              2007,
+              2684
+            ],
+            "angle": -0.8500000000000059,
+            "rows": 5,
+            "cols": 86,
+            "pitch_x": 14.25,
+            "pitch_y": 14.25,
+            "threshold": 0.463,
+            "uncertain": 23,
+            "fill": 0.116,
+            "uncertain_fraction": 0.0535,
+            "grid": "candidates/woodcut/n22_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n22_b2",
+            "box": [
+              784,
+              645,
+              2007,
+              2684
+            ],
+            "angle": -0.8500000000000059,
+            "rows": 73,
+            "cols": 86,
+            "pitch_x": 14.25,
+            "pitch_y": 14.25,
+            "threshold": 0.463,
+            "uncertain": 589,
+            "fill": 0.596,
+            "uncertain_fraction": 0.0938,
+            "grid": "candidates/woodcut/n22_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n22_b3",
+            "box": [
+              784,
+              645,
+              2007,
+              2684
+            ],
+            "angle": -0.8500000000000059,
+            "rows": 61,
+            "cols": 86,
+            "pitch_x": 14.25,
+            "pitch_y": 14.25,
+            "threshold": 0.463,
+            "uncertain": 500,
+            "fill": 0.757,
+            "uncertain_fraction": 0.0953,
+            "grid": "candidates/woodcut/n22_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n22_b1",
+            "box": [
+              784,
+              645,
+              2007,
+              2684
+            ],
+            "angle": 0.0,
+            "rows": 143,
+            "cols": 86,
+            "pitch_x": 14.62,
+            "pitch_y": 14.23,
+            "threshold": 0.455,
+            "uncertain": 575,
+            "fill": 0.564,
+            "uncertain_fraction": 0.0468,
+            "grid": "candidates/warped/n22_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n23",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n23/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_24_p1",
+          "book": "vorsterman1527",
+          "plate": "24",
+          "band": "1",
+          "image": "n23",
+          "region": "b1",
+          "box": "390 555 1300 2002",
+          "angle": "-0.5500000000000069",
+          "pitch": "12.28/12.28",
+          "rows": "32",
+          "cols": "72",
+          "uncertain": "0.126",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_24_p3",
+          "book": "vorsterman1527",
+          "plate": "24",
+          "band": "3",
+          "image": "n23",
+          "region": "b3",
+          "box": "390 555 1300 2002",
+          "angle": "-0.5500000000000069",
+          "pitch": "12.28/12.28",
+          "rows": "32",
+          "cols": "73",
+          "uncertain": "0.198",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_24_p4",
+          "book": "vorsterman1527",
+          "plate": "24",
+          "band": "4",
+          "image": "n23",
+          "region": "b4",
+          "box": "390 555 1300 2002",
+          "angle": "-0.5500000000000069",
+          "pitch": "12.28/12.28",
+          "rows": "11",
+          "cols": "73",
+          "uncertain": "0.131",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n23_b1",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 32,
+            "cols": 72,
+            "pitch_x": 16.38,
+            "pitch_y": 16.38,
+            "threshold": 0.455,
+            "uncertain": 260,
+            "fill": 0.467,
+            "uncertain_fraction": 0.1128,
+            "grid": "candidates/woodcut/n23_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n23_b2",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 33,
+            "cols": 72,
+            "pitch_x": 16.38,
+            "pitch_y": 16.38,
+            "threshold": 0.455,
+            "uncertain": 212,
+            "fill": 0.356,
+            "uncertain_fraction": 0.0892,
+            "grid": "candidates/woodcut/n23_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n23_b3",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 31,
+            "cols": 73,
+            "pitch_x": 16.38,
+            "pitch_y": 16.38,
+            "threshold": 0.455,
+            "uncertain": 435,
+            "fill": 0.555,
+            "uncertain_fraction": 0.1922,
+            "grid": "candidates/woodcut/n23_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n23_b4",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": -0.5500000000000069,
+            "rows": 11,
+            "cols": 73,
+            "pitch_x": 16.38,
+            "pitch_y": 16.38,
+            "threshold": 0.455,
+            "uncertain": 96,
+            "fill": 0.573,
+            "uncertain_fraction": 0.1196,
+            "grid": "candidates/woodcut/n23_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n23_b1",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": 0.0,
+            "rows": 32,
+            "cols": 73,
+            "pitch_x": 16.34,
+            "pitch_y": 17.23,
+            "threshold": 0.467,
+            "uncertain": 198,
+            "fill": 0.425,
+            "uncertain_fraction": 0.0848,
+            "grid": "candidates/warped/n23_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n23_b2",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": 0.0,
+            "rows": 33,
+            "cols": 73,
+            "pitch_x": 16.34,
+            "pitch_y": 17.23,
+            "threshold": 0.467,
+            "uncertain": 144,
+            "fill": 0.403,
+            "uncertain_fraction": 0.0598,
+            "grid": "candidates/warped/n23_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n23_b3",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": 0.0,
+            "rows": 32,
+            "cols": 73,
+            "pitch_x": 16.34,
+            "pitch_y": 17.23,
+            "threshold": 0.467,
+            "uncertain": 116,
+            "fill": 0.346,
+            "uncertain_fraction": 0.0497,
+            "grid": "candidates/warped/n23_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n23_b4",
+            "box": [
+              520,
+              740,
+              1732,
+              2669
+            ],
+            "angle": 0.0,
+            "rows": 9,
+            "cols": 74,
+            "pitch_x": 16.34,
+            "pitch_y": 17.23,
+            "threshold": 0.467,
+            "uncertain": 67,
+            "fill": 0.435,
+            "uncertain_fraction": 0.1006,
+            "grid": "candidates/warped/n23_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n24",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n24/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_25_p1",
+          "book": "vorsterman1527",
+          "plate": "25",
+          "band": "1",
+          "image": "n24",
+          "region": "b1",
+          "box": "609 559 1524 2020",
+          "angle": "-0.20000000000000817",
+          "pitch": "12.38/12.38",
+          "rows": "35",
+          "cols": "75",
+          "uncertain": "0.156",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_25_p2",
+          "book": "vorsterman1527",
+          "plate": "25",
+          "band": "2",
+          "image": "n24",
+          "region": "b2",
+          "box": "609 559 1524 2020",
+          "angle": "-0.20000000000000817",
+          "pitch": "12.38/12.38",
+          "rows": "31",
+          "cols": "75",
+          "uncertain": "0.127",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_25_p3",
+          "book": "vorsterman1527",
+          "plate": "25",
+          "band": "3",
+          "image": "n24",
+          "region": "b3",
+          "box": "609 559 1524 2020",
+          "angle": "-0.20000000000000817",
+          "pitch": "12.38/12.38",
+          "rows": "45",
+          "cols": "75",
+          "uncertain": "0.135",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n24_b1",
+            "box": [
+              820,
+              746,
+              2024,
+              2681
+            ],
+            "angle": -0.20000000000000817,
+            "rows": 35,
+            "cols": 73,
+            "pitch_x": 16.49,
+            "pitch_y": 16.49,
+            "threshold": 0.443,
+            "uncertain": 424,
+            "fill": 0.441,
+            "uncertain_fraction": 0.1659,
+            "grid": "candidates/woodcut/n24_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b2",
+            "box": [
+              820,
+              746,
+              2024,
+              2681
+            ],
+            "angle": -0.20000000000000817,
+            "rows": 31,
+            "cols": 73,
+            "pitch_x": 16.49,
+            "pitch_y": 16.49,
+            "threshold": 0.443,
+            "uncertain": 302,
+            "fill": 0.418,
+            "uncertain_fraction": 0.1335,
+            "grid": "candidates/woodcut/n24_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b3",
+            "box": [
+              820,
+              746,
+              2024,
+              2681
+            ],
+            "angle": -0.20000000000000817,
+            "rows": 44,
+            "cols": 74,
+            "pitch_x": 16.49,
+            "pitch_y": 16.49,
+            "threshold": 0.443,
+            "uncertain": 444,
+            "fill": 0.636,
+            "uncertain_fraction": 0.1364,
+            "grid": "candidates/woodcut/n24_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n24_b1",
+            "box": [
+              820,
+              746,
+              2024,
+              2681
+            ],
+            "angle": 0.0,
+            "rows": 32,
+            "cols": 76,
+            "pitch_x": 15.53,
+            "pitch_y": 17.53,
+            "threshold": 0.471,
+            "uncertain": 149,
+            "fill": 0.361,
+            "uncertain_fraction": 0.0613,
+            "grid": "candidates/warped/n24_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b2",
+            "box": [
+              820,
+              746,
+              2024,
+              2681
+            ],
+            "angle": 0.0,
+            "rows": 31,
+            "cols": 75,
+            "pitch_x": 15.53,
+            "pitch_y": 17.53,
+            "threshold": 0.471,
+            "uncertain": 133,
+            "fill": 0.337,
+            "uncertain_fraction": 0.0572,
+            "grid": "candidates/warped/n24_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n24_b3",
+            "box": [
+              820,
+              746,
+              2024,
+              2681
+            ],
+            "angle": 0.0,
+            "rows": 42,
+            "cols": 75,
+            "pitch_x": 15.53,
+            "pitch_y": 17.53,
+            "threshold": 0.471,
+            "uncertain": 218,
+            "fill": 0.415,
+            "uncertain_fraction": 0.0692,
+            "grid": "candidates/warped/n24_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n25",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n25/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_26_p1",
+          "book": "vorsterman1527",
+          "plate": "26",
+          "band": "1",
+          "image": "n25",
+          "region": "b1",
+          "box": "383 555 1292 1957",
+          "angle": "0.4499999999999895",
+          "pitch": "12.85/12.85",
+          "rows": "17",
+          "cols": "71",
+          "uncertain": "0.226",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_26_p2",
+          "book": "vorsterman1527",
+          "plate": "26",
+          "band": "2",
+          "image": "n25",
+          "region": "b2",
+          "box": "383 555 1292 1957",
+          "angle": "0.4499999999999895",
+          "pitch": "12.85/12.85",
+          "rows": "17",
+          "cols": "72",
+          "uncertain": "0.209",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_26_p3",
+          "book": "vorsterman1527",
+          "plate": "26",
+          "band": "3",
+          "image": "n25",
+          "region": "b3",
+          "box": "383 555 1292 1957",
+          "angle": "0.4499999999999895",
+          "pitch": "12.85/12.85",
+          "rows": "17",
+          "cols": "72",
+          "uncertain": "0.176",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_26_p4",
+          "book": "vorsterman1527",
+          "plate": "26",
+          "band": "4",
+          "image": "n25",
+          "region": "b4",
+          "box": "383 555 1292 1957",
+          "angle": "0.4499999999999895",
+          "pitch": "12.85/12.85",
+          "rows": "17",
+          "cols": "72",
+          "uncertain": "0.261",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_26_p5",
+          "book": "vorsterman1527",
+          "plate": "26",
+          "band": "5",
+          "image": "n25",
+          "region": "b5",
+          "box": "383 555 1292 1957",
+          "angle": "0.4499999999999895",
+          "pitch": "12.85/12.85",
+          "rows": "17",
+          "cols": "72",
+          "uncertain": "0.173",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_26_p6",
+          "book": "vorsterman1527",
+          "plate": "26",
+          "band": "6",
+          "image": "n25",
+          "region": "b6",
+          "box": "383 555 1292 1957",
+          "angle": "0.4499999999999895",
+          "pitch": "12.85/12.85",
+          "rows": "18",
+          "cols": "71",
+          "uncertain": "0.184",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n25_b1",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.4499999999999895,
+            "rows": 17,
+            "cols": 71,
+            "pitch_x": 17.14,
+            "pitch_y": 17.14,
+            "threshold": 0.482,
+            "uncertain": 229,
+            "fill": 0.524,
+            "uncertain_fraction": 0.1897,
+            "grid": "candidates/woodcut/n25_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b2",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.4499999999999895,
+            "rows": 17,
+            "cols": 72,
+            "pitch_x": 17.14,
+            "pitch_y": 17.14,
+            "threshold": 0.482,
+            "uncertain": 204,
+            "fill": 0.538,
+            "uncertain_fraction": 0.1667,
+            "grid": "candidates/woodcut/n25_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b3",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.4499999999999895,
+            "rows": 17,
+            "cols": 72,
+            "pitch_x": 17.14,
+            "pitch_y": 17.14,
+            "threshold": 0.482,
+            "uncertain": 211,
+            "fill": 0.484,
+            "uncertain_fraction": 0.1724,
+            "grid": "candidates/woodcut/n25_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b4",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.4499999999999895,
+            "rows": 17,
+            "cols": 72,
+            "pitch_x": 17.14,
+            "pitch_y": 17.14,
+            "threshold": 0.482,
+            "uncertain": 225,
+            "fill": 0.561,
+            "uncertain_fraction": 0.1838,
+            "grid": "candidates/woodcut/n25_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b5",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.4499999999999895,
+            "rows": 17,
+            "cols": 72,
+            "pitch_x": 17.14,
+            "pitch_y": 17.14,
+            "threshold": 0.482,
+            "uncertain": 289,
+            "fill": 0.434,
+            "uncertain_fraction": 0.2361,
+            "grid": "candidates/woodcut/n25_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b6",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.4499999999999895,
+            "rows": 18,
+            "cols": 71,
+            "pitch_x": 17.14,
+            "pitch_y": 17.14,
+            "threshold": 0.482,
+            "uncertain": 270,
+            "fill": 0.601,
+            "uncertain_fraction": 0.2113,
+            "grid": "candidates/woodcut/n25_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n25_b1",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.0,
+            "rows": 34,
+            "cols": 73,
+            "pitch_x": 16.33,
+            "pitch_y": 17.14,
+            "threshold": 0.498,
+            "uncertain": 189,
+            "fill": 0.425,
+            "uncertain_fraction": 0.0761,
+            "grid": "candidates/warped/n25_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b2",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.0,
+            "rows": 17,
+            "cols": 72,
+            "pitch_x": 16.33,
+            "pitch_y": 17.14,
+            "threshold": 0.498,
+            "uncertain": 83,
+            "fill": 0.264,
+            "uncertain_fraction": 0.0678,
+            "grid": "candidates/warped/n25_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b3",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.0,
+            "rows": 17,
+            "cols": 72,
+            "pitch_x": 16.33,
+            "pitch_y": 17.14,
+            "threshold": 0.498,
+            "uncertain": 51,
+            "fill": 0.334,
+            "uncertain_fraction": 0.0417,
+            "grid": "candidates/warped/n25_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b4",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 73,
+            "pitch_x": 16.33,
+            "pitch_y": 17.14,
+            "threshold": 0.498,
+            "uncertain": 95,
+            "fill": 0.315,
+            "uncertain_fraction": 0.0723,
+            "grid": "candidates/warped/n25_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n25_b5",
+            "box": [
+              510,
+              740,
+              1727,
+              2604
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 74,
+            "pitch_x": 16.33,
+            "pitch_y": 17.14,
+            "threshold": 0.498,
+            "uncertain": 118,
+            "fill": 0.453,
+            "uncertain_fraction": 0.0886,
+            "grid": "candidates/warped/n25_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n27",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n27/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_28_p1",
+          "book": "vorsterman1527",
+          "plate": "28",
+          "band": "1",
+          "image": "n27",
+          "region": "b1",
+          "box": "411 534 1306 2008",
+          "angle": "-0.6500000000000066",
+          "pitch": "10.21/10.21",
+          "rows": "70",
+          "cols": "87",
+          "uncertain": "0.189",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_28_p2",
+          "book": "vorsterman1527",
+          "plate": "28",
+          "band": "2",
+          "image": "n27",
+          "region": "b2",
+          "box": "411 534 1306 2008",
+          "angle": "-0.6500000000000066",
+          "pitch": "10.21/10.21",
+          "rows": "72",
+          "cols": "87",
+          "uncertain": "0.203",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n27_b1",
+            "box": [
+              547,
+              710,
+              1741,
+              2677
+            ],
+            "angle": -0.6500000000000066,
+            "rows": 70,
+            "cols": 87,
+            "pitch_x": 13.62,
+            "pitch_y": 13.62,
+            "threshold": 0.467,
+            "uncertain": 802,
+            "fill": 0.522,
+            "uncertain_fraction": 0.1317,
+            "grid": "candidates/woodcut/n27_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n27_b2",
+            "box": [
+              547,
+              710,
+              1741,
+              2677
+            ],
+            "angle": -0.6500000000000066,
+            "rows": 72,
+            "cols": 87,
+            "pitch_x": 13.62,
+            "pitch_y": 13.62,
+            "threshold": 0.467,
+            "uncertain": 865,
+            "fill": 0.587,
+            "uncertain_fraction": 0.1381,
+            "grid": "candidates/woodcut/n27_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n27_b1",
+            "box": [
+              547,
+              710,
+              1741,
+              2677
+            ],
+            "angle": 0.0,
+            "rows": 141,
+            "cols": 88,
+            "pitch_x": 13.62,
+            "pitch_y": 13.77,
+            "threshold": 0.467,
+            "uncertain": 1037,
+            "fill": 0.446,
+            "uncertain_fraction": 0.0836,
+            "grid": "candidates/warped/n27_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n28",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n28/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_29_p2",
+          "book": "vorsterman1527",
+          "plate": "29",
+          "band": "2",
+          "image": "n28",
+          "region": "b2",
+          "box": "570 523 1501 2031",
+          "angle": "-0.9000000000000057",
+          "pitch": "11.5/11.5",
+          "rows": "27",
+          "cols": "83",
+          "uncertain": "0.172",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_29_p4",
+          "book": "vorsterman1527",
+          "plate": "29",
+          "band": "4",
+          "image": "n28",
+          "region": "b4",
+          "box": "570 523 1501 2031",
+          "angle": "-0.9000000000000057",
+          "pitch": "11.5/11.5",
+          "rows": "25",
+          "cols": "83",
+          "uncertain": "0.121",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n28_b1",
+            "box": [
+              762,
+              691,
+              2020,
+              2714
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 27,
+            "cols": 84,
+            "pitch_x": 15.33,
+            "pitch_y": 15.33,
+            "threshold": 0.49,
+            "uncertain": 119,
+            "fill": 0.722,
+            "uncertain_fraction": 0.0525,
+            "grid": "candidates/woodcut/n28_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n28_b2",
+            "box": [
+              762,
+              691,
+              2020,
+              2714
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 5,
+            "cols": 84,
+            "pitch_x": 15.33,
+            "pitch_y": 15.33,
+            "threshold": 0.49,
+            "uncertain": 33,
+            "fill": 0.464,
+            "uncertain_fraction": 0.0786,
+            "grid": "candidates/woodcut/n28_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n28_b3",
+            "box": [
+              762,
+              691,
+              2020,
+              2714
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 27,
+            "cols": 84,
+            "pitch_x": 15.33,
+            "pitch_y": 15.33,
+            "threshold": 0.49,
+            "uncertain": 326,
+            "fill": 0.401,
+            "uncertain_fraction": 0.1437,
+            "grid": "candidates/woodcut/n28_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n28_b4",
+            "box": [
+              762,
+              691,
+              2020,
+              2714
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 19,
+            "cols": 84,
+            "pitch_x": 15.33,
+            "pitch_y": 15.33,
+            "threshold": 0.49,
+            "uncertain": 90,
+            "fill": 0.596,
+            "uncertain_fraction": 0.0564,
+            "grid": "candidates/woodcut/n28_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n28_b5",
+            "box": [
+              762,
+              691,
+              2020,
+              2714
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 25,
+            "cols": 84,
+            "pitch_x": 15.33,
+            "pitch_y": 15.33,
+            "threshold": 0.49,
+            "uncertain": 193,
+            "fill": 0.346,
+            "uncertain_fraction": 0.0919,
+            "grid": "candidates/woodcut/n28_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n28_b6",
+            "box": [
+              762,
+              691,
+              2020,
+              2714
+            ],
+            "angle": -0.9000000000000057,
+            "rows": 21,
+            "cols": 84,
+            "pitch_x": 15.33,
+            "pitch_y": 15.33,
+            "threshold": 0.49,
+            "uncertain": 69,
+            "fill": 0.706,
+            "uncertain_fraction": 0.0391,
+            "grid": "candidates/woodcut/n28_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n28_b1",
+            "box": [
+              762,
+              691,
+              2020,
+              2714
+            ],
+            "angle": 0.0,
+            "rows": 124,
+            "cols": 81,
+            "pitch_x": 15.34,
+            "pitch_y": 16.57,
+            "threshold": 0.49,
+            "uncertain": 622,
+            "fill": 0.547,
+            "uncertain_fraction": 0.0619,
+            "grid": "candidates/warped/n28_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n29",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n29/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_30_p1",
+          "book": "vorsterman1527",
+          "plate": "30",
+          "band": "1",
+          "image": "n29",
+          "region": "b1",
+          "box": "417 564 1328 2037",
+          "angle": "-0.5000000000000071",
+          "pitch": "11.34/11.34",
+          "rows": "50",
+          "cols": "81",
+          "uncertain": "0.123",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_30_p2",
+          "book": "vorsterman1527",
+          "plate": "30",
+          "band": "2",
+          "image": "n29",
+          "region": "b2",
+          "box": "417 564 1328 2037",
+          "angle": "-0.5000000000000071",
+          "pitch": "11.34/11.34",
+          "rows": "32",
+          "cols": "81",
+          "uncertain": "0.154",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_30_p3",
+          "book": "vorsterman1527",
+          "plate": "30",
+          "band": "3",
+          "image": "n29",
+          "region": "b3",
+          "box": "417 564 1328 2037",
+          "angle": "-0.5000000000000071",
+          "pitch": "11.34/11.34",
+          "rows": "32",
+          "cols": "81",
+          "uncertain": "0.126",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n29_b1",
+            "box": [
+              557,
+              753,
+              1770,
+              2716
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 28,
+            "cols": 80,
+            "pitch_x": 15.12,
+            "pitch_y": 15.12,
+            "threshold": 0.439,
+            "uncertain": 232,
+            "fill": 0.792,
+            "uncertain_fraction": 0.1036,
+            "grid": "candidates/woodcut/n29_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n29_b2",
+            "box": [
+              557,
+              753,
+              1770,
+              2716
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 20,
+            "cols": 80,
+            "pitch_x": 15.12,
+            "pitch_y": 15.12,
+            "threshold": 0.439,
+            "uncertain": 224,
+            "fill": 0.664,
+            "uncertain_fraction": 0.14,
+            "grid": "candidates/woodcut/n29_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n29_b3",
+            "box": [
+              557,
+              753,
+              1770,
+              2716
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 32,
+            "cols": 80,
+            "pitch_x": 15.12,
+            "pitch_y": 15.12,
+            "threshold": 0.439,
+            "uncertain": 362,
+            "fill": 0.643,
+            "uncertain_fraction": 0.1414,
+            "grid": "candidates/woodcut/n29_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n29_b4",
+            "box": [
+              557,
+              753,
+              1770,
+              2716
+            ],
+            "angle": -0.5000000000000071,
+            "rows": 32,
+            "cols": 80,
+            "pitch_x": 15.12,
+            "pitch_y": 15.12,
+            "threshold": 0.439,
+            "uncertain": 298,
+            "fill": 0.385,
+            "uncertain_fraction": 0.1164,
+            "grid": "candidates/woodcut/n29_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n29_b1",
+            "box": [
+              557,
+              753,
+              1770,
+              2716
+            ],
+            "angle": 0.0,
+            "rows": 47,
+            "cols": 81,
+            "pitch_x": 15.08,
+            "pitch_y": 16.51,
+            "threshold": 0.463,
+            "uncertain": 198,
+            "fill": 0.551,
+            "uncertain_fraction": 0.052,
+            "grid": "candidates/warped/n29_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n29_b2",
+            "box": [
+              557,
+              753,
+              1770,
+              2716
+            ],
+            "angle": 0.0,
+            "rows": 33,
+            "cols": 81,
+            "pitch_x": 15.08,
+            "pitch_y": 16.51,
+            "threshold": 0.463,
+            "uncertain": 121,
+            "fill": 0.566,
+            "uncertain_fraction": 0.0453,
+            "grid": "candidates/warped/n29_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n29_b3",
+            "box": [
+              557,
+              753,
+              1770,
+              2716
+            ],
+            "angle": 0.0,
+            "rows": 32,
+            "cols": 80,
+            "pitch_x": 15.08,
+            "pitch_y": 16.51,
+            "threshold": 0.463,
+            "uncertain": 193,
+            "fill": 0.375,
+            "uncertain_fraction": 0.0754,
+            "grid": "candidates/warped/n29_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n30",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n30/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_31_p1",
+          "book": "vorsterman1527",
+          "plate": "31",
+          "band": "1",
+          "image": "n30",
+          "region": "b1",
+          "box": "596 548 1494 2056",
+          "angle": "-1.0500000000000052",
+          "pitch": "11.1/11.1",
+          "rows": "53",
+          "cols": "85",
+          "uncertain": "0.121",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n30_b1",
+            "box": [
+              795,
+              731,
+              1993,
+              2711
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 53,
+            "cols": 85,
+            "pitch_x": 14.78,
+            "pitch_y": 14.78,
+            "threshold": 0.459,
+            "uncertain": 485,
+            "fill": 0.519,
+            "uncertain_fraction": 0.1077,
+            "grid": "candidates/woodcut/n30_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n30_b2",
+            "box": [
+              795,
+              731,
+              1993,
+              2711
+            ],
+            "angle": -1.0500000000000052,
+            "rows": 64,
+            "cols": 85,
+            "pitch_x": 14.78,
+            "pitch_y": 14.78,
+            "threshold": 0.459,
+            "uncertain": 520,
+            "fill": 0.627,
+            "uncertain_fraction": 0.0956,
+            "grid": "candidates/woodcut/n30_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n30_b1",
+            "box": [
+              795,
+              731,
+              1993,
+              2711
+            ],
+            "angle": 0.0,
+            "rows": 123,
+            "cols": 89,
+            "pitch_x": 13.53,
+            "pitch_y": 15.74,
+            "threshold": 0.475,
+            "uncertain": 533,
+            "fill": 0.531,
+            "uncertain_fraction": 0.0487,
+            "grid": "candidates/warped/n30_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n31",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n31/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_32_p2",
+          "book": "vorsterman1527",
+          "plate": "32",
+          "band": "2",
+          "image": "n31",
+          "region": "b2",
+          "box": "367 515 1306 1997",
+          "angle": "-1.2500000000000044",
+          "pitch": "9.54/9.54",
+          "rows": "74",
+          "cols": "95",
+          "uncertain": "0.136",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n31_b1",
+            "box": [
+              504,
+              688,
+              1741,
+              2653
+            ],
+            "angle": -1.2000000000000046,
+            "rows": 77,
+            "cols": 94,
+            "pitch_x": 12.72,
+            "pitch_y": 12.72,
+            "threshold": 0.463,
+            "uncertain": 730,
+            "fill": 0.633,
+            "uncertain_fraction": 0.1009,
+            "grid": "candidates/woodcut/n31_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n31_b2",
+            "box": [
+              504,
+              688,
+              1741,
+              2653
+            ],
+            "angle": -1.2000000000000046,
+            "rows": 74,
+            "cols": 94,
+            "pitch_x": 12.72,
+            "pitch_y": 12.72,
+            "threshold": 0.463,
+            "uncertain": 806,
+            "fill": 0.648,
+            "uncertain_fraction": 0.1159,
+            "grid": "candidates/woodcut/n31_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n31_b1",
+            "box": [
+              504,
+              688,
+              1741,
+              2653
+            ],
+            "angle": 0.0,
+            "rows": 151,
+            "cols": 94,
+            "pitch_x": 13.11,
+            "pitch_y": 12.71,
+            "threshold": 0.471,
+            "uncertain": 773,
+            "fill": 0.571,
+            "uncertain_fraction": 0.0545,
+            "grid": "candidates/warped/n31_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n32",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n32/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_33_p1",
+          "book": "vorsterman1527",
+          "plate": "33",
+          "band": "1",
+          "image": "n32",
+          "region": "b1",
+          "box": "609 535 1509 2023",
+          "angle": "-1.100000000000005",
+          "pitch": "10.87/10.87",
+          "rows": "88",
+          "cols": "85",
+          "uncertain": "0.133",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n32_b1",
+            "box": [
+              813,
+              711,
+              2012,
+              2697
+            ],
+            "angle": -1.100000000000005,
+            "rows": 86,
+            "cols": 84,
+            "pitch_x": 14.48,
+            "pitch_y": 14.48,
+            "threshold": 0.463,
+            "uncertain": 714,
+            "fill": 0.526,
+            "uncertain_fraction": 0.0988,
+            "grid": "candidates/woodcut/n32_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n32_b2",
+            "box": [
+              813,
+              711,
+              2012,
+              2697
+            ],
+            "angle": -1.100000000000005,
+            "rows": 47,
+            "cols": 84,
+            "pitch_x": 14.48,
+            "pitch_y": 14.48,
+            "threshold": 0.463,
+            "uncertain": 249,
+            "fill": 0.791,
+            "uncertain_fraction": 0.0631,
+            "grid": "candidates/woodcut/n32_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n32_b1",
+            "box": [
+              813,
+              711,
+              2012,
+              2697
+            ],
+            "angle": 0.0,
+            "rows": 137,
+            "cols": 83,
+            "pitch_x": 14.37,
+            "pitch_y": 14.85,
+            "threshold": 0.451,
+            "uncertain": 803,
+            "fill": 0.579,
+            "uncertain_fraction": 0.0706,
+            "grid": "candidates/warped/n32_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n35",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n35/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_36_p1",
+          "book": "vorsterman1527",
+          "plate": "36",
+          "band": "1",
+          "image": "n35",
+          "region": "b1",
+          "box": "380 493 1303 2008",
+          "angle": "-0.7500000000000062",
+          "pitch": "9.76/9.76",
+          "rows": "48",
+          "cols": "95",
+          "uncertain": "0.135",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_36_p3",
+          "book": "vorsterman1527",
+          "plate": "36",
+          "band": "3",
+          "image": "n35",
+          "region": "b3",
+          "box": "380 493 1303 2008",
+          "angle": "-0.7500000000000062",
+          "pitch": "9.76/9.76",
+          "rows": "17",
+          "cols": "93",
+          "uncertain": "0.13",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n35_b1",
+            "box": [
+              511,
+              688,
+              1737,
+              2677
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 49,
+            "cols": 95,
+            "pitch_x": 13.02,
+            "pitch_y": 13.02,
+            "threshold": 0.443,
+            "uncertain": 489,
+            "fill": 0.64,
+            "uncertain_fraction": 0.105,
+            "grid": "candidates/woodcut/n35_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n35_b2",
+            "box": [
+              511,
+              688,
+              1737,
+              2677
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 75,
+            "cols": 95,
+            "pitch_x": 13.02,
+            "pitch_y": 13.02,
+            "threshold": 0.443,
+            "uncertain": 654,
+            "fill": 0.665,
+            "uncertain_fraction": 0.0918,
+            "grid": "candidates/woodcut/n35_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n35_b3",
+            "box": [
+              511,
+              688,
+              1737,
+              2677
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 17,
+            "cols": 93,
+            "pitch_x": 13.02,
+            "pitch_y": 13.02,
+            "threshold": 0.443,
+            "uncertain": 143,
+            "fill": 0.706,
+            "uncertain_fraction": 0.0904,
+            "grid": "candidates/woodcut/n35_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n35_b1",
+            "box": [
+              511,
+              688,
+              1737,
+              2677
+            ],
+            "angle": 0.0,
+            "rows": 139,
+            "cols": 95,
+            "pitch_x": 13.02,
+            "pitch_y": 14.13,
+            "threshold": 0.459,
+            "uncertain": 748,
+            "fill": 0.588,
+            "uncertain_fraction": 0.0566,
+            "grid": "candidates/warped/n35_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n36",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n36/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_37_p1",
+          "book": "vorsterman1527",
+          "plate": "37",
+          "band": "1",
+          "image": "n36",
+          "region": "b1",
+          "box": "599 500 1518 2004",
+          "angle": "-0.7500000000000062",
+          "pitch": "11.19/11.19",
+          "rows": "23",
+          "cols": "84",
+          "uncertain": "0.232",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_37_p2",
+          "book": "vorsterman1527",
+          "plate": "37",
+          "band": "2",
+          "image": "n36",
+          "region": "b2",
+          "box": "599 500 1518 2004",
+          "angle": "-0.7500000000000062",
+          "pitch": "11.19/11.19",
+          "rows": "104",
+          "cols": "84",
+          "uncertain": "0.141",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n36_b1",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 4,
+            "cols": 84,
+            "pitch_x": 14.93,
+            "pitch_y": 14.93,
+            "threshold": 0.455,
+            "uncertain": 31,
+            "fill": 0.074,
+            "uncertain_fraction": 0.0923,
+            "grid": "candidates/woodcut/n36_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b2",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 4,
+            "cols": 84,
+            "pitch_x": 14.93,
+            "pitch_y": 14.93,
+            "threshold": 0.455,
+            "uncertain": 39,
+            "fill": 0.702,
+            "uncertain_fraction": 0.1161,
+            "grid": "candidates/woodcut/n36_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b3",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 20,
+            "cols": 84,
+            "pitch_x": 14.93,
+            "pitch_y": 14.93,
+            "threshold": 0.455,
+            "uncertain": 305,
+            "fill": 0.624,
+            "uncertain_fraction": 0.1815,
+            "grid": "candidates/woodcut/n36_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b4",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": -0.7500000000000062,
+            "rows": 104,
+            "cols": 84,
+            "pitch_x": 14.93,
+            "pitch_y": 14.93,
+            "threshold": 0.455,
+            "uncertain": 1044,
+            "fill": 0.598,
+            "uncertain_fraction": 0.1195,
+            "grid": "candidates/woodcut/n36_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n36_b1",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": 0.0,
+            "rows": 26,
+            "cols": 83,
+            "pitch_x": 14.92,
+            "pitch_y": 14.16,
+            "threshold": 0.459,
+            "uncertain": 209,
+            "fill": 0.342,
+            "uncertain_fraction": 0.0968,
+            "grid": "candidates/warped/n36_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b2",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": 0.0,
+            "rows": 5,
+            "cols": 83,
+            "pitch_x": 14.92,
+            "pitch_y": 14.16,
+            "threshold": 0.459,
+            "uncertain": 28,
+            "fill": 0.265,
+            "uncertain_fraction": 0.0675,
+            "grid": "candidates/warped/n36_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b3",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 83,
+            "pitch_x": 14.92,
+            "pitch_y": 14.16,
+            "threshold": 0.459,
+            "uncertain": 33,
+            "fill": 0.696,
+            "uncertain_fraction": 0.0221,
+            "grid": "candidates/warped/n36_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b4",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": 0.0,
+            "rows": 16,
+            "cols": 83,
+            "pitch_x": 14.92,
+            "pitch_y": 14.16,
+            "threshold": 0.459,
+            "uncertain": 64,
+            "fill": 0.334,
+            "uncertain_fraction": 0.0482,
+            "grid": "candidates/warped/n36_b4.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b5",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 83,
+            "pitch_x": 14.92,
+            "pitch_y": 14.16,
+            "threshold": 0.459,
+            "uncertain": 71,
+            "fill": 0.47,
+            "uncertain_fraction": 0.0475,
+            "grid": "candidates/warped/n36_b5.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b6",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": 0.0,
+            "rows": 18,
+            "cols": 83,
+            "pitch_x": 14.92,
+            "pitch_y": 14.16,
+            "threshold": 0.459,
+            "uncertain": 98,
+            "fill": 0.438,
+            "uncertain_fraction": 0.0656,
+            "grid": "candidates/warped/n36_b6.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n36_b7",
+            "box": [
+              799,
+              657,
+              2024,
+              2672
+            ],
+            "angle": 0.0,
+            "rows": 31,
+            "cols": 83,
+            "pitch_x": 14.92,
+            "pitch_y": 14.16,
+            "threshold": 0.459,
+            "uncertain": 292,
+            "fill": 0.459,
+            "uncertain_fraction": 0.1135,
+            "grid": "candidates/warped/n36_b7.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n38",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n38/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_39",
+          "book": "vorsterman1527",
+          "plate": "39",
+          "band": "1",
+          "image": "n38",
+          "region": "b1",
+          "box": "599 437 1649 2193",
+          "angle": "-0.6000000000000068",
+          "pitch": "8.7/8.7",
+          "rows": "198",
+          "cols": "121",
+          "uncertain": "0.163",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n38_b1",
+            "box": [
+              799,
+              712,
+              2041,
+              2704
+            ],
+            "angle": -0.6000000000000068,
+            "rows": 76,
+            "cols": 107,
+            "pitch_x": 11.59,
+            "pitch_y": 11.59,
+            "threshold": 0.451,
+            "uncertain": 1237,
+            "fill": 0.506,
+            "uncertain_fraction": 0.1521,
+            "grid": "candidates/woodcut/n38_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n38_b2",
+            "box": [
+              799,
+              712,
+              2041,
+              2704
+            ],
+            "angle": -0.6000000000000068,
+            "rows": 90,
+            "cols": 107,
+            "pitch_x": 11.59,
+            "pitch_y": 11.59,
+            "threshold": 0.451,
+            "uncertain": 984,
+            "fill": 0.696,
+            "uncertain_fraction": 0.1022,
+            "grid": "candidates/woodcut/n38_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n38_b1",
+            "box": [
+              799,
+              712,
+              2041,
+              2704
+            ],
+            "angle": 0.0,
+            "rows": 169,
+            "cols": 107,
+            "pitch_x": 11.35,
+            "pitch_y": 11.59,
+            "threshold": 0.463,
+            "uncertain": 1095,
+            "fill": 0.497,
+            "uncertain_fraction": 0.0606,
+            "grid": "candidates/warped/n38_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n41",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n41/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_42_p1",
+          "book": "vorsterman1527",
+          "plate": "42",
+          "band": "1",
+          "image": "n41",
+          "region": "b1",
+          "box": "417 568 1328 2011",
+          "angle": "0.29999999999999005",
+          "pitch": "41.5/41.5",
+          "rows": "16",
+          "cols": "21",
+          "uncertain": "0.435",
+          "status": "redo"
+        },
+        {
+          "name": "vorsterman1527_42_p2",
+          "book": "vorsterman1527",
+          "plate": "42",
+          "band": "2",
+          "image": "n41",
+          "region": "b2",
+          "box": "417 568 1328 2011",
+          "angle": "0.29999999999999005",
+          "pitch": "41.5/41.5",
+          "rows": "8",
+          "cols": "21",
+          "uncertain": "0.417",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n41_b1",
+            "box": [
+              543,
+              757,
+              1770,
+              2682
+            ],
+            "angle": 0.8499999999999881,
+            "rows": 44,
+            "cols": 29,
+            "pitch_x": 41.87,
+            "pitch_y": 41.87,
+            "threshold": 0.353,
+            "uncertain": 373,
+            "fill": 0.611,
+            "uncertain_fraction": 0.2923,
+            "grid": "candidates/woodcut/n41_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n41_b1",
+            "box": [
+              543,
+              757,
+              1770,
+              2682
+            ],
+            "angle": 0.0,
+            "rows": 5,
+            "cols": 31,
+            "pitch_x": 39.38,
+            "pitch_y": 38.66,
+            "threshold": 0.349,
+            "uncertain": 47,
+            "fill": 0.555,
+            "uncertain_fraction": 0.3032,
+            "grid": "candidates/warped/n41_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n41_b2",
+            "box": [
+              543,
+              757,
+              1770,
+              2682
+            ],
+            "angle": 0.0,
+            "rows": 25,
+            "cols": 31,
+            "pitch_x": 39.38,
+            "pitch_y": 38.66,
+            "threshold": 0.349,
+            "uncertain": 207,
+            "fill": 0.627,
+            "uncertain_fraction": 0.2671,
+            "grid": "candidates/warped/n41_b2.txt",
+            "review_status": "needs_grid_and_motif_review"
+          },
+          {
+            "name": "n41_b3",
+            "box": [
+              543,
+              757,
+              1770,
+              2682
+            ],
+            "angle": 0.0,
+            "rows": 15,
+            "cols": 31,
+            "pitch_x": 39.38,
+            "pitch_y": 38.66,
+            "threshold": 0.349,
+            "uncertain": 149,
+            "fill": 0.6,
+            "uncertain_fraction": 0.3204,
+            "grid": "candidates/warped/n41_b3.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    },
+    {
+      "book": "vorsterman1527",
+      "image": "n42",
+      "source": "https://archive.org/details/VostermanAf1527CeEstUngMET/page/n42/mode/1up",
+      "previous": [
+        {
+          "name": "vorsterman1527_43",
+          "book": "vorsterman1527",
+          "plate": "43",
+          "band": "1",
+          "image": "n42",
+          "region": "b1",
+          "box": "539 562 1490 2157",
+          "angle": "-1.650000000000003",
+          "pitch": "15.11/15.11",
+          "rows": "104",
+          "cols": "62",
+          "uncertain": "0.132",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n42_b1",
+            "box": [
+              726,
+              750,
+              1988,
+              2857
+            ],
+            "angle": -1.650000000000003,
+            "rows": 103,
+            "cols": 63,
+            "pitch_x": 20.15,
+            "pitch_y": 20.15,
+            "threshold": 0.525,
+            "uncertain": 954,
+            "fill": 0.451,
+            "uncertain_fraction": 0.147,
+            "grid": "candidates/woodcut/n42_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n42_b1",
+            "box": [
+              726,
+              750,
+              1988,
+              2857
+            ],
+            "angle": 0.0,
+            "rows": 105,
+            "cols": 63,
+            "pitch_x": 20.24,
+            "pitch_y": 20.15,
+            "threshold": 0.514,
+            "uncertain": 951,
+            "fill": 0.441,
+            "uncertain_fraction": 0.1438,
+            "grid": "candidates/warped/n42_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2481,
+        3508
+      ]
+    }
+  ]
+}
